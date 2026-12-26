@@ -1,0 +1,6 @@
+print("Item\tPrice")
+print("Chai\tRs 60")
+print("Samosa\tRs 50")
+print("Line one\nLine two")
+print("Ustad ne kaha: \"Shabash!\"")
+print("File: C:\\Users\\Ali")

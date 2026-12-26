@@ -1,0 +1,11 @@
+# Chai dhaba menu card
+print("=" * 28)
+print("      USTAD JI CHAI DHABA")
+print("=" * 28)
+print("Doodh patti\tRs 80")
+print("Kashmiri chai\tRs 150")
+print("Paratha\t\tRs 70")
+print("-" * 28)
+print("Timing: 4 pm", "1 am", sep=" to ")
+print("=" * 28, end="\n\n")
+print("Shukriya!")
